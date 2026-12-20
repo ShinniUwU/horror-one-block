@@ -1,0 +1,8 @@
+{
+ "name": "horror.gun.antimatter_rifle.name",
+ "display": "horror:antimatter_rifle_display",
+ "data": "horror:antimatter_rifle_data",
+ "tooltip": "horror.gun.antimatter_rifle.desc",
+ "type": "sniper",
+ "sort": 2
+}

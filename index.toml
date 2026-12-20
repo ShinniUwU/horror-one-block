@@ -1,0 +1,897 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/MouseTweaks.cfg"
+hash = "4069ce1a439d8c37453c1b1e9f2037e0942674c7e48723a39b37eab245792ad4"
+preserve = true
+
+[[files]]
+file = "config/appleskin-client.toml"
+hash = "dff3715219ec03809cc6e9ef8fad1ec222a1c168f0574b7ab4849fe0b6b80c72"
+
+[[files]]
+file = "config/bridgingmod.json"
+hash = "eef769adc221ff76ded6725d104057ceba329ce108ac67440e3784fbbe653ad3"
+
+[[files]]
+file = "config/codxlib.json"
+hash = "9bbcd79887fd495801e28733a5c4e59b6ba7a1a51c45c6782d03804e6557abef"
+
+[[files]]
+file = "config/craftpresence.json"
+hash = "adb79d5fcc94f00f73a13888c18bc7004a788ae20f684c4e5abbb956e1ebb383"
+
+[[files]]
+file = "config/e4mc/e4mc.toml"
+hash = "d3236414d0fd31bbc7d361a6b7e239685b7791ae4d2ff4fc554a9bed286a340e"
+
+[[files]]
+file = "config/embeddium-fingerprint.json"
+hash = "eaf4f02ee5760cc1f61987ec5fd3eecdab6a1d5511423d98ced2f8ad68e3c807"
+
+[[files]]
+file = "config/embeddium-mixins.properties"
+hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
+
+[[files]]
+file = "config/embeddium-options.json"
+hash = "b4b0aaec74cd2c37a2d0d384a4195768d8d7cbc9f86c7d993694e394fa35664d"
+preserve = true
+
+[[files]]
+file = "config/entityculling.json"
+hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
+
+[[files]]
+file = "config/ferritecore-mixin.toml"
+hash = "c164439c632aa7c95c07edec5cfef74b8e2d5671a8445a781deeb4de7ad0c8b6"
+
+[[files]]
+file = "config/fml.toml"
+hash = "eb6e8b8eda9682889a83d55262ef96cf37153d58fe7f0fa5d5cb1da5d9f7dd9b"
+
+[[files]]
+file = "config/forge-client.toml"
+hash = "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc"
+
+[[files]]
+file = "config/immediatelyfast.json"
+hash = "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa"
+
+[[files]]
+file = "config/jade/hide-blocks.json"
+hash = "247df2699ebb5a0d4c9585aeeb267ef9388cd5bee2b13ca340f35124a135b35b"
+preserve = true
+
+[[files]]
+file = "config/jade/hide-entities.json"
+hash = "22b4560c3dc05da35a70bb6611da0ce04cff295ab8c663afd58e725c396a24b3"
+preserve = true
+
+[[files]]
+file = "config/jade/jade.json"
+hash = "232b2c43b97c8e5729a8d522abcd1d63ca93e7a54befe1dfbaaabf8fd2c1aa50"
+preserve = true
+
+[[files]]
+file = "config/jade/plugins.json"
+hash = "d570398d0b7d4c9b348fdcfb235e2481c72b951685ea5b293b257670d4fcc825"
+preserve = true
+
+[[files]]
+file = "config/jade/sort-order.json"
+hash = "65471cbdd0592bfe0caea3682324bb0785dc3f3765b73391f880921f8ba61366"
+preserve = true
+
+[[files]]
+file = "config/jei/blacklist.json"
+hash = "3ca754fefc49ea02e5203353bc3390e520e6717dd8b148aa07042f0b48a78621"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-client.ini"
+hash = "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-colors.ini"
+hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-debug.ini"
+hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+preserve = true
+
+[[files]]
+file = "config/jei/client/default/jei-mod-id-format.ini"
+hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
+preserve = true
+
+[[files]]
+file = "config/jei/client/ingredient-list-mod-sort-order.ini"
+hash = "b65d6c35d5e917820726c19ccccb25b77e35d7dd1e9450f4dc736f504cce523e"
+preserve = true
+
+[[files]]
+file = "config/jei/client/ingredient-list-type-sort-order.ini"
+hash = "359bee5c7a36ba751976b3f8e47d2a3fdf9b3a8fd40d0efdb6fe94e1a007b995"
+preserve = true
+
+[[files]]
+file = "config/jei/client/recipe-category-sort-order.ini"
+hash = "023cff659174bd292b067a808b640a6fd98a41f216c544bca60ae8989f96f1fe"
+preserve = true
+
+[[files]]
+file = "config/jei/server/world/default/jei-server.ini"
+hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
+preserve = true
+
+[[files]]
+file = "config/mezz_config/client/default/settings.ini"
+hash = "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
+preserve = true
+
+[[files]]
+file = "config/modernfix-common.toml"
+hash = "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "e5863685641ee9d07a572807beb2f5d2d1e873073e09509d2af00659e85485dc"
+
+[[files]]
+file = "config/mutantmonsters-common.toml"
+hash = "64e2393805ee3a8c893cbf24cdab23f9c2151de0f55fc8bceb28e42170cbccc4"
+
+[[files]]
+file = "config/oculus.properties"
+hash = "c02a2882120dd39529076142ab3549c497070d504a31c6858f3c93b88a545f35"
+preserve = true
+
+[[files]]
+file = "config/playerrevive-client.json"
+hash = "66afd32595b00de5d2837780a5866d600e296d9200a4e4fb1b6a2ef94693c909"
+
+[[files]]
+file = "config/playerrevive.json"
+hash = "0b4bf474ace547596a379d50e47b69c1f0fcd97393fa31f89f296c950845d52c"
+
+[[files]]
+file = "config/simplebedrockmodel-client.toml"
+hash = "b37982e0286a75e47ba11061f60d5cd721494e82603d5c1eb89714e1f77f180c"
+
+[[files]]
+file = "config/sodiumdynamiclights-client.toml"
+hash = "5b36aeb152da44539b205ccf3e87f0edf46079f7be97aa677bf53c2f370d62d9"
+
+[[files]]
+file = "config/sophisticatedbackpacks-common.toml"
+hash = "6674ec92f625296aa8accc93d71fdf1eecfc8050111c5ae7b6d9a94b4fe14506"
+
+[[files]]
+file = "config/sophisticatedcore-client.toml"
+hash = "3175ac14ac1da55ba706d1f0321c0b5620cd968a381e60323b283778e7b6d9e6"
+
+[[files]]
+file = "config/sophisticatedcore-common.toml"
+hash = "e4ab452d5368aa579fbe09885ed7303d35acf78a2a160d89315a1d0c1e93f906"
+
+[[files]]
+file = "config/sound_physics_remastered/occlusion.properties"
+hash = "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb"
+preserve = true
+
+[[files]]
+file = "config/sound_physics_remastered/reflectivity.properties"
+hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
+preserve = true
+
+[[files]]
+file = "config/sound_physics_remastered/sound_rates.properties"
+hash = "c8686e57c5512de48a1cadb2af67030ec2ff0066f332266b74ce22a3b21074a2"
+preserve = true
+
+[[files]]
+file = "config/sound_physics_remastered/soundphysics.properties"
+hash = "d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d"
+preserve = true
+
+[[files]]
+file = "config/tacz-client.toml"
+hash = "f26cabffcc843e060f5d11b746e85a48d6365015ef6b3772d4a639c549793ce8"
+
+[[files]]
+file = "config/tacz-common.toml"
+hash = "c81998764e068a907c27515f90deaf948f443102b61c049b45ca56fd57ed9c54"
+
+[[files]]
+file = "config/transition.json"
+hash = "60420a41571a4658b91babfa2b47d6fefb7c1766eeea969f51ff98ab34c2431c"
+
+[[files]]
+file = "config/trender.json"
+hash = "fe0bed19bd0927b3d519816c73378730689080a8f07e66a6167c266ffde29dd2"
+
+[[files]]
+file = "config/voicechat-client.toml"
+hash = "24a7b91377e08d0d8bc2805793c8150d473241aa816cbaa6fca9d254aa537ca5"
+preserve = true
+
+[[files]]
+file = "config/yacl.json5"
+hash = "d26a63d3cdf326412ba86dcc2781060bc53ed6c74ac7808e65325452e264e820"
+
+[[files]]
+file = "kubejs/assets/horror/animations/arm.animation.json"
+hash = "b77e540048a99516e4dd5a81854ecd42ad72add91f1ba97feaa01138fc9595c0"
+
+[[files]]
+file = "kubejs/assets/horror/animations/balloon.animation.json"
+hash = "45ab57882fc675419d43bf3dab6b272341d8f942a6303e3105fc153feb0044f9"
+
+[[files]]
+file = "kubejs/assets/horror/animations/bones.animation.json"
+hash = "a17b5bc3128a5a4039032b8c46d6ddf08ac77c9957068552233e4eb19c95dd7e"
+
+[[files]]
+file = "kubejs/assets/horror/animations/clown.animation.json"
+hash = "1b22ccf9c6547cddc5883c5f5af31b906990c157e8ff4270ae9a5a314a4e1433"
+
+[[files]]
+file = "kubejs/assets/horror/animations/faces.animation.json"
+hash = "531af28c6e3438aef9ffd0f8e641905cf1d0d3bef107ae9e6e1b1bf1ffafbee7"
+
+[[files]]
+file = "kubejs/assets/horror/animations/gnome.animation.json"
+hash = "be98e8ba1af96d0e5a92b91a2b3d8d08edd0512446a0c75daea28ac7b8a91bc3"
+
+[[files]]
+file = "kubejs/assets/horror/animations/grinner.animation.json"
+hash = "586d462bac555097334bd6f426756ce5a243eb7136285123a0d5d4b926d92afc"
+
+[[files]]
+file = "kubejs/assets/horror/animations/horned.animation.json"
+hash = "ca41449a133433543e840a31a6636f6be3f6c696839b7f33089fd1180fc88e9b"
+
+[[files]]
+file = "kubejs/assets/horror/animations/longlegs.animation.json"
+hash = "9f84502fd341b2f3cba676bcce502ebce52c5090f50a3e1a0e401c01d52699d8"
+
+[[files]]
+file = "kubejs/assets/horror/animations/maw.animation.json"
+hash = "10a04fba830c0462e8fdcd7b693cf55cea0d534cbc9806b04c007d079c668d09"
+
+[[files]]
+file = "kubejs/assets/horror/animations/skinwalker.animation.json"
+hash = "bb51a7fbdfbdfb75925b9c34513eccda834b16d2aacdb47ae007f96d19247aa2"
+
+[[files]]
+file = "kubejs/assets/horror/geo/arm.geo.json"
+hash = "6ed601285c012e56db1ecacaf3c0ebcd13a4b8036424ce0bdb94daba06f0ba18"
+
+[[files]]
+file = "kubejs/assets/horror/geo/balloon.geo.json"
+hash = "df8ca2b5c7488c4a20b67f1de65dfaa9db251903bc6573814aac851657f89198"
+
+[[files]]
+file = "kubejs/assets/horror/geo/bones.geo.json"
+hash = "43891abc17a740b7e1b9d2572ad1ca22b9088e2b00b4ea57ea12ce08786472c5"
+
+[[files]]
+file = "kubejs/assets/horror/geo/clown.geo.json"
+hash = "15fed0175d943c1b67e54a025ecf3860fa9fc7d5c2e23f22fcd1c215231b3d71"
+
+[[files]]
+file = "kubejs/assets/horror/geo/faces.geo.json"
+hash = "ea60f6e5a5fe46d72625afe3bc4b50ce351b5b2be8e3f8fb3d96776f19d45793"
+
+[[files]]
+file = "kubejs/assets/horror/geo/gnome.geo.json"
+hash = "84ca705910eb690026619bf6eb78dfcf05c634fcce781c9aa3f4f80a25c44d73"
+
+[[files]]
+file = "kubejs/assets/horror/geo/grinner.geo.json"
+hash = "ef31ac5e15854dc6c6db150979899ecf2ae615099f6c20b774706206b4d0cece"
+
+[[files]]
+file = "kubejs/assets/horror/geo/horned.geo.json"
+hash = "87ccc9cf390535fe07f6400e8a81bf00a62c5610722f4fed55c0dd5231355743"
+
+[[files]]
+file = "kubejs/assets/horror/geo/longlegs.geo.json"
+hash = "0353cc4d0bcd677a69ca6c24884ff82420457f1bfa8a9330f7804d3663993873"
+
+[[files]]
+file = "kubejs/assets/horror/geo/maw.geo.json"
+hash = "b9d006f61d0d6d54d241142c7f55f3f45013eec8a9291df3c09656aa18ce9cc1"
+
+[[files]]
+file = "kubejs/assets/horror/geo/skinwalker.geo.json"
+hash = "adf1540aba9f33d6a4a77ad5e588aa86d32b32708a08a44abb24fd5c35267d0a"
+
+[[files]]
+file = "kubejs/assets/horror/geo/skinwalker_slim.geo.json"
+hash = "6cee064a570dca8f6d36b8e7507b3e00b9c9bd430f88c7f70d740b07f86d4508"
+
+[[files]]
+file = "kubejs/assets/horror/lang/en_us.json"
+hash = "b2ef0bde8ccec285cefa4ea542aac8bd50bc5f586b40a8979335e88443fe25be"
+
+[[files]]
+file = "kubejs/assets/horror/models/block/ammo_crate.json"
+hash = "6d3f079c77678584e32091251427b878217848d9109712850a272285fbb6bf25"
+
+[[files]]
+file = "kubejs/assets/horror/textures/block/ammo_bullet.png"
+hash = "c0312af311a6b1f55eb7ef726fcadd8a5f91901303ee63b35acdf2c95c4ceba2"
+
+[[files]]
+file = "kubejs/assets/horror/textures/block/ammo_crate.png"
+hash = "ee371602d510a7d72648256ed6d608c1a513e5db5eb3478c6cf1d2aa828090ba"
+
+[[files]]
+file = "kubejs/assets/horror/textures/block/ammo_inside.png"
+hash = "edd37d628461c6f89726646777b615598dded43e590275e5f00bcaddef9d2e0f"
+
+[[files]]
+file = "kubejs/assets/horror/textures/block/arm_skin.png"
+hash = "043da9120516bef4b3eeb3b5de12946f7a0451ef189246b84bf07c8bb13af6f9"
+
+[[files]]
+file = "kubejs/assets/horror/textures/block/blood_altar.png"
+hash = "21b3a234efb0a7961330cc2c5d8368f688a98197e05c2ea836196eb0fa4b32fe"
+
+[[files]]
+file = "kubejs/assets/horror/textures/block/blood_altar_top.png"
+hash = "9b6afa94b1ea03d57fd65c9ea1d23e3f9e1e4b06c2ff381a12c2002a7eeb7646"
+
+[[files]]
+file = "kubejs/assets/horror/textures/block/cage_bars.png"
+hash = "a4c4260e68c8f88af24cb9260a4f74e90aed4bb488fcdd3915667ebfcaed078d"
+
+[[files]]
+file = "kubejs/assets/horror/textures/block/cage_lock.png"
+hash = "799a1d59348c3d006a43494f0a4bc72102bf58176bf94f83fbbed421da3f4dba"
+
+[[files]]
+file = "kubejs/assets/horror/textures/block/cage_wall.png"
+hash = "47038c7c59d1436d57c8dd369360b46ff35a9750af5d75bf41474d8d47468b44"
+
+[[files]]
+file = "kubejs/assets/horror/textures/block/lucky_block.png"
+hash = "2b2b74c7a23279d24ab16b4bf40b8452f51e9dc440e1bfef4529f4de4b10d5bb"
+
+[[files]]
+file = "kubejs/assets/horror/textures/block/rift_flesh.png"
+hash = "c3d655a1c4d1260770e5795eb792d7412eec4f96bb9f3c19920c4605649c28c7"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/arm.png"
+hash = "fb7be9a3c3a424413507d77a89ab1cc8fef83ab81728ec7001cbb8dfe94afb64"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/arm_glowmask.png"
+hash = "b262bd68d44f93637b9949caf7ff7ce0b6b6ed839c3a2468681952b215ec4d95"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/balloon.png"
+hash = "baac588c760c8a3fb308ff6372ad00ecd5d4f9f9abb85f6f8d29efb67cc7e146"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/balloon_glowmask.png"
+hash = "b262bd68d44f93637b9949caf7ff7ce0b6b6ed839c3a2468681952b215ec4d95"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/bones.png"
+hash = "667c7f0bf2aff2226444278bbcf6ce73bb79f0ae3f10d60e5deae23d3680072e"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/bones_glowmask.png"
+hash = "297031dcea8d451ed9d84b248b10e7b2f30f0741c92edadeb816fda617bdbd58"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/clown.png"
+hash = "66be3dabaf381bd0ebff452841bb33f15ef7247675a71db38fb24a2fce895916"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/clown_glowmask.png"
+hash = "44df7b5f2eee47ede00ce78625c92c297c3532be4c487338e213cbed321745af"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/faces.png"
+hash = "69742b361e29eb760d702b11557c4576b57a25302999c48211e88a88c4e725fa"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/faces_glowmask.png"
+hash = "b262bd68d44f93637b9949caf7ff7ce0b6b6ed839c3a2468681952b215ec4d95"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/gnome.png"
+hash = "f2e99ba8dd8054574ab884e34ab0269c93a87293baa548a60f1c0e7922fa581e"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/gnome_glowmask.png"
+hash = "56ecc10a6b20b22cdd98722d6e880cc131eea163abd9f9ade71ea206ed216ca6"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/grinner.png"
+hash = "9004919005779d8b72da389560f44f311d63c5f77594cf09f8bb6fa6c051ef5f"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/grinner_glowmask.png"
+hash = "6287b744df1201da2f2a58aac5c41903e235d114e0eb94e56ba5d4b3aff3eb6b"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/horned.png"
+hash = "826d4eb17d5c458601c8f31ae094b4bee8a53bc59437add7ac802fadd1930c51"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/horned_glowmask.png"
+hash = "7e45febc260a8592fad390f62bb73517afd5b81ccc882fb2f347a7619794eca4"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/longlegs.png"
+hash = "a22eae64980049584ea2cbb2139a0632960fcdcfb0696f1d955fa4e6e09e4c7b"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/longlegs_glowmask.png"
+hash = "fc57dc01bc9aa825c8eaa80b32ac3f352cab7fa9e86d6d2953651437fec1c2d9"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/maw.png"
+hash = "a633432c84a89587eb181f67a26ae48979b925e663fe8fb582375f9c65c44a5e"
+
+[[files]]
+file = "kubejs/assets/horror/textures/entity/maw_glowmask.png"
+hash = "a633432c84a89587eb181f67a26ae48979b925e663fe8fb582375f9c65c44a5e"
+
+[[files]]
+file = "kubejs/assets/horror/textures/gui/scare_clown.png"
+hash = "2fe5eb61821c0009c067b7df24c1af0280a1462e036c302a778c66c07a0720ce"
+
+[[files]]
+file = "kubejs/assets/horror/textures/gui/scare_faces.png"
+hash = "4b447c0b3277855e42a899517eb9f0d2e0101b760ad46b87a5d224788e1c6894"
+
+[[files]]
+file = "kubejs/assets/horror/textures/gui/scare_grinner.png"
+hash = "7fc182c86b5e7c3946ea91ecc71b7081a482676121a02d65ce4bc7c0e52d895f"
+
+[[files]]
+file = "kubejs/assets/horror/textures/item/ammo_pack.png"
+hash = "6d8c380825cca925ed6334455420a1604451560dc5fcc5d0a792252871187124"
+
+[[files]]
+file = "kubejs/assets/horror/textures/item/cage_key.png"
+hash = "a47907e87c017229842f91ec2ad118c270bad3574b6f89a9d845ec885c2d02cb"
+
+[[files]]
+file = "kubejs/assets/horror/textures/item/repair_kit.png"
+hash = "a35cf258e7cd88c8da0654f98a30d48a54e3a268acee48516b70cb71faaa14d1"
+
+[[files]]
+file = "kubejs/client_scripts/horror_client.js"
+hash = "149d304e338e67758b62e3cff207cd5d144c6b1fcb5776735c2eca2f2fd1ac44"
+
+[[files]]
+file = "kubejs/config/client.properties"
+hash = "dc74da92920c5c3f1461d409e9dcd41cf669420e749b1403436b031af1ee5eeb"
+
+[[files]]
+file = "kubejs/config/packicon.png"
+hash = "d8b629696a6289e5ecdc5f1c6bc2880636b1b5d13e09a04506fd44e367a9a5d7"
+
+[[files]]
+file = "kubejs/data/horror/advancements/h.json"
+hash = "a55ca5449f9a3dcef70d94501ee3863edf019efb9c4881ebf3cfa87835162617"
+
+[[files]]
+file = "kubejs/data/horror/advancements/o1.json"
+hash = "a90b91113fd8cf47ed70d79b7252e5c4786418bc56a900efff2a91bad8dd9a5a"
+
+[[files]]
+file = "kubejs/data/horror/advancements/o2.json"
+hash = "7c59e3198e6cc62bbb443942d54731b5b253d62fddbcf785289ff0754cae629f"
+
+[[files]]
+file = "kubejs/data/horror/advancements/r1.json"
+hash = "b8dc591f1f34be8643c82a85049e10f4073559bed0c5fe958b107e3b3cea25d7"
+
+[[files]]
+file = "kubejs/data/horror/advancements/r2.json"
+hash = "4871416b71f6a53984bcf37f669550f6effaf401845a43b2a29d7364f73a610f"
+
+[[files]]
+file = "kubejs/data/horror/advancements/r3.json"
+hash = "7cee3d4391e10d65af622520b101ace338765ff8d16463a55eca98f1178bdbc7"
+
+[[files]]
+file = "kubejs/data/horror/advancements/root.json"
+hash = "dc5c18857f9e621d0ee05adaf6d0833d0a4151edb01e4693d89bdbec2060da56"
+
+[[files]]
+file = "kubejs/data/horror/curios/entities/player.json"
+hash = "a55cfdec83090b2cefef23a0fdbb15c4daf67998165ae4e11c387616fa349226"
+
+[[files]]
+file = "kubejs/server_scripts/10_horror.js"
+hash = "838ad2e256f4ba419d3f2fd2955e1b7daa68df65cfe443c526783b295409d02a"
+
+[[files]]
+file = "kubejs/server_scripts/20_extras.js"
+hash = "d4f2241659a0a9fa81cdf5138496a7363adcf14bb96ed9f8b5f8c1a5e236b852"
+
+[[files]]
+file = "kubejs/server_scripts/30_islands.js"
+hash = "d03ce73a560764dfa5799dff983d7e92ecfc482c1b35516c08cd9b6e922a86bf"
+
+[[files]]
+file = "kubejs/startup_scripts/00_guns.js"
+hash = "3110db96b78924e5d06fae081b01cef4118bc260e901d1b45f367c059964348a"
+
+[[files]]
+file = "kubejs/startup_scripts/horror.js"
+hash = "d4d9d00eaa8af8f498f0765a979e8561dc686473741fe1f166dadb981c10e9c6"
+
+[[files]]
+file = "mods/BridgingMod-2.5.1+1.20.1.forge-release.pw.toml"
+hash = "a40fdf01b8b58c54be3b561f6e1b431e6945b6f8662faf14aea18419c2a179df"
+metafile = true
+
+[[files]]
+file = "mods/Clumps-forge-1.20.1-12.0.0.4.pw.toml"
+hash = "e1d66f5c3a5ed6a2b05185f72da8ba98107b80ede61115273ae8aefa0af52fc5"
+metafile = true
+
+[[files]]
+file = "mods/CraftPresence-2.7.1+1.20.1-forge.pw.toml"
+hash = "4680b023227137a0f428bdefcc023940f5fa48a6fd1790d4bbc080296022da93"
+metafile = true
+
+[[files]]
+file = "mods/CreativeCore_FORGE_v2.12.44_mc1.20.1.pw.toml"
+hash = "6f3ec9d04be7e634903b4f2ef5840d0cd8e78c88baf7bb7182e4f24d74b640ba"
+metafile = true
+
+[[files]]
+file = "mods/ImmediatelyFast-Forge-1.5.6+1.20.4.pw.toml"
+hash = "a2926072ae917940468c77fa83e56ff2a26c65b445e6980d6fb4c99ab05c72ec"
+metafile = true
+
+[[files]]
+file = "mods/Jade-1.20.1-Forge-11.13.4.pw.toml"
+hash = "b23cb15b14b8ebd5f64b8db943f44c35a109c874d48e74b635f38fe63401d50a"
+metafile = true
+
+[[files]]
+file = "mods/MouseTweaks-forge-mc1.20.1-2.25.1.pw.toml"
+hash = "0a7102f0644135b899e75fc777cbb7bc59a2a9a12eb212627f93e7671e167cb3"
+metafile = true
+
+[[files]]
+file = "mods/MutantMonsters-v8.0.8-1.20.1-Forge.pw.toml"
+hash = "3b151582ac5b139d85b6a0f407b52a4c2ad6db95f2196158dcc86f6f7eb4e65b"
+metafile = true
+
+[[files]]
+file = "mods/PlayerRevive_FORGE_v2.0.31_mc1.20.1.pw.toml"
+hash = "76ec09f6a675edbf4417954d48f67eebdce2a8bf68c78f8754ba2dfe9b3416f8"
+metafile = true
+
+[[files]]
+file = "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.pw.toml"
+hash = "0b2865f6e1c25932239ca7909b9df2c89efe5dbcdd92cc3ebae02d4e86f794ce"
+metafile = true
+
+[[files]]
+file = "mods/UniLib-1.2.1+1.20.1-forge.pw.toml"
+hash = "6eebd8a8539154d5e82a75a339cdf709dd95960391e980d7f11aa2e5261a9c7f"
+metafile = true
+
+[[files]]
+file = "mods/appleskin-forge-mc1.20.1-2.5.1.pw.toml"
+hash = "19a03d28bb2692db0c0d372e431e73ede3bb4030ae1601edadd631361a3f99ee"
+metafile = true
+
+[[files]]
+file = "mods/architectury-9.2.14-forge.pw.toml"
+hash = "f488d84077c904c9eceff6cfd6eb42440a8c3ff1a0af20dd668c399552faa5a8"
+metafile = true
+
+[[files]]
+file = "mods/boh-0.0.11.1-forge-1.20.1.pw.toml"
+hash = "426a36153be1271e01a0490d2e6276d5e10805add77df160ed8b3efb34edd505"
+metafile = true
+
+[[files]]
+file = "mods/curios-forge-5.14.1+1.20.1.pw.toml"
+hash = "5aafcba83158dbadb539ea290b62006e0e01ddf5398efffd6ae9942934899afc"
+metafile = true
+
+[[files]]
+file = "mods/e4mc-forge-6.2.3.pw.toml"
+hash = "b30ad1ed0b745e150d3684c85463b806af161bcdbd8d7fca192fd089ef446085"
+metafile = true
+
+[[files]]
+file = "mods/embeddium-0.3.31+mc1.20.1.pw.toml"
+hash = "5cd83ccaba360264826a0550d6b20e815086bc79994f66758fa396ec8e3a7825"
+metafile = true
+
+[[files]]
+file = "mods/entityculling-forge-1.12.3-mc1.20.1.pw.toml"
+hash = "690a3998346627d591ad517aa72261f4fd3e9f84ede3df4ccfbfdc14a780201f"
+metafile = true
+
+[[files]]
+file = "mods/entityjs-forge-0.7.6.pw.toml"
+hash = "8b115660de5329ae6c6c516b6942a3d877fbbc82a32301cb0fbe0d714ba50368"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore-6.0.1-forge.pw.toml"
+hash = "db571d26edfdd5e91ad658f2fb933a8ecc30a768be5f4dde86c7fa9e31b9b51a"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-forge-1.20.1-4.8.6.pw.toml"
+hash = "514470b139e1962d6277502729d58f69d90bd3361777ef416db79f66778c96b8"
+metafile = true
+
+[[files]]
+file = "mods/horror-world-1.0.0.jar"
+hash = "7e6ee2184dcb70f6d7e793e082c525f2071b58ab2f4c34d62f555369b38ca5fd"
+
+[[files]]
+file = "mods/jei-1.20.1-forge-15.75.0.244.pw.toml"
+hash = "d99e3ae4d8b08d7bf9bf600a084578513caad1397b2d0384d217d9dc045865df"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-forge-2001.6.5-build.26.pw.toml"
+hash = "d00f08068ba85e44f308f9027b39f967ffac998b0248f1f9b92527809ab8b5bb"
+metafile = true
+
+[[files]]
+file = "mods/kurolib-0.6-forge-1.20.1.pw.toml"
+hash = "b2dd102009c149bc8850c1979c25cbbc280c2ea964faba1fc13031738b44ade0"
+metafile = true
+
+[[files]]
+file = "mods/mezz_config-1.20.1-forge-0.7.6.pw.toml"
+hash = "14a489838f16d5a965a039fd55215724aae9d53d77452adf137c7759c00ed332"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-forge-5.28.14+mc1.20.1.pw.toml"
+hash = "922145609a4e0d9c3c01b646e0f2e9288cb060b76fa2449a61fc23f0fb0b6865"
+metafile = true
+
+[[files]]
+file = "mods/oculus-mc1.20.1-1.8.0.pw.toml"
+hash = "e784c81bbd5c3e18b788c5820f5093057f1a55a8cb856147b10eb79baac9f276"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-lib-forge-1.0.2-rc1+1.20.pw.toml"
+hash = "f2d2b18a94a833248ad668d27d8938a1150781a1ff5dc8faf7b55dff7e27c48f"
+metafile = true
+
+[[files]]
+file = "mods/rhino-forge-2001.2.3-build.10.pw.toml"
+hash = "1d12a4bc47065be6294c9af555fd3cf13a527a00d44533c39a1c1763cab6cade"
+metafile = true
+
+[[files]]
+file = "mods/sodium_dynamic_lights-2.0.2+1.20.1-forge.pw.toml"
+hash = "4cd39074fb9a1123a95be2ca0afd2327bdff046d5687c2e55fffd072b600fb23"
+metafile = true
+
+[[files]]
+file = "mods/sodium_options_api-2.0.0+1.20.1-forge.pw.toml"
+hash = "1bbd34a6b8b47c575cc2974ff2a1893cb5f7d89345054a7aa1a8161037eec5b1"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedbackpacks-1.20.1-3.26.27.2293.pw.toml"
+hash = "cfafaf1b96fcab88cee0926713be5348c5dd7836df629dbd255d75c280fa682b"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedcore-1.20.1-1.5.49.2538.pw.toml"
+hash = "03d46f76b5a49d30b0a09dec898a10a38f97f5ad0a47498a84136988c8ad2e4f"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered-forge-1.20.1-1.5.1.pw.toml"
+hash = "c0b00c5017153cce4b66563ba0d4770d19c806e06df1430eadddefa7181dcb1d"
+metafile = true
+
+[[files]]
+file = "mods/tacz-forge-1.20.1-1.2.0-hotfix2.pw.toml"
+hash = "2a8aa00f5f9d15fcbd7a13041f78559b90e2ead3bdccf8efebf3c5e5fb825e2f"
+metafile = true
+
+[[files]]
+file = "mods/txnilib-2.1.0+1.20.1-forge.pw.toml"
+hash = "400c4d9d2fc58954609cf5cfa331713d62265ec0fe0718bdfe4984dd19165d6d"
+metafile = true
+
+[[files]]
+file = "mods/voicechat-forge-1.20.1-2.6.22.pw.toml"
+hash = "098e9d67762bf8b057973fbb7fc7a6adc62607d5ca98acae7280a44f93a24d93"
+metafile = true
+
+[[files]]
+file = "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.pw.toml"
+hash = "e22b5722f71c0ed0bcf0d2898901e43f6477e21ff6c0262f3489e3e689e63eee"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "55d49e1fb6379f39303466812befae37baac69d08e7793ddffb0238f307749ad"
+preserve = true
+
+[[files]]
+file = "resourcepacks/Horror One Block.zip"
+hash = "9ce2f9bc484d62eb107fe9c8a391eb903a10e44073ddaf1313d7eacdabf1d20c"
+
+[[files]]
+file = "resourcepacks/Paragon_ResourcePack.1.0.1.pw.toml"
+hash = "9a8c429b59f9d59a7b48bb786fd3f54db2963f6d19c33479a7578801e3252f09"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.8.1.pw.toml"
+hash = "23e58bcb59a30e623500f3692e839d8cf1e0a3a7af4debf8227a13e62605e46e"
+metafile = true
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/display/ammo/energy_cell_display.json"
+hash = "bfdcab38a5ac39e08451b64136f1636934a685b4fbdf7831a07cc4071355b530"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/display/guns/antimatter_rifle_display.json"
+hash = "5c48e8c3d838adf9ab63ddd77f60138c66d4bea489bfa530ce1c597a7819c59d"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/display/guns/flamethrower_display.json"
+hash = "ee6dff9d84aa6515e59a4f991a59e2d0fae099dff41cd19fe37013358e7cfd43"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/display/guns/golden_minigun_display.json"
+hash = "ffe85a61df39a079451785da370847be70e847a0670a938d70694dcc3909c6c8"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/display/guns/mining_laser_display.json"
+hash = "cc41344080488c9d41c6d3029470c0420c64356c996ce719caace8b4c066d43b"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/display/guns/ray_gun_display.json"
+hash = "519babe225f6adc05b39334425fa3915ca4b6a250a1fdccc289fb22577b17f7e"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/display/guns/space_pistol_display.json"
+hash = "1acaa759631831ab0b706df30750bdd38eda805dc63215a598706bc9a349b361"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/gunpack_info.json"
+hash = "439fb43d1a310ded25819085b970fe24162d47b4b48cb0a1cf95dc3bd084da5f"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/lang/en_us.json"
+hash = "a2c3ec4a7f107d4578e94adc05d3b81cbcf26525daf18ce5c6afadee9efd4846"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/ammo/slot/energy_cell.png"
+hash = "1ff5e5074f8eeb65896f82ffb2a994e4f222517c0f5e9f21913edaaf3111ce8a"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/ammo/texture/energy_cell.png"
+hash = "6b0b3f5d44be38abb2a6878adbfe003f666dde85f37e69a336e643aa4a56fba9"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/gun/slot/antimatter_rifle.png"
+hash = "4bc79eb3306243994007a04f20a95a2b19cd4ae8179117eb45b20d58131af233"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/gun/slot/flamethrower.png"
+hash = "259aaa23db6936505f4d9c5b85297e3504555729341d79866f31d5359cce0358"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/gun/slot/golden_minigun.png"
+hash = "286921a689ed2ef64304a85aaa83f5e4bb9441e31f176abfb5dda202a3fe7f28"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/gun/slot/mining_laser.png"
+hash = "1d63e102eaab4432df86d546c4da26171673aa0e0fdc0d888141d3c7fd4064c7"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/gun/slot/ray_gun.png"
+hash = "1f5a8657c9955d33e16b0362168c6f311ee1d8abe4eff525cfd37ca70ed2a24e"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/gun/slot/space_pistol.png"
+hash = "90ee5f63d13aae926725e1d9615c2ba066f412ef317b2524e5b0321ebe7bf584"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/gun/texture/antimatter_rifle.png"
+hash = "75c222667b501b88b2de51c9119091afc82b9c3421e086a01a3f868e0b1e9f31"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/gun/texture/flamethrower.png"
+hash = "fb07d20d433495b45348cf5895a692a9bee7ce90ec1630fec80a2f2f07abb687"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/gun/texture/golden_minigun.png"
+hash = "90bfe597fd6ab8085dbb437790605656fcb23f6f188d33eb89cde3da1317c372"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/gun/texture/mining_laser.png"
+hash = "0068ade5158427dbefd21bf0abeaaf9facc72312e2a974938de0d342fe29878d"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/gun/texture/ray_gun.png"
+hash = "e7060ed2d0969270cc771c982fba927c2a8c575e35cd07d81148f11e08b4756f"
+
+[[files]]
+file = "tacz/horror_guns/assets/horror/textures/gun/texture/space_pistol.png"
+hash = "cc84f9d5e9a69561cfdf5fea2c599daed703df78d7587c5850a613f710c0b756"
+
+[[files]]
+file = "tacz/horror_guns/data/horror/data/guns/antimatter_rifle_data.json"
+hash = "9585f6d4b222cdfb5a760e60d3a057f61dcab7277aa6d795039dcfbd88578695"
+
+[[files]]
+file = "tacz/horror_guns/data/horror/data/guns/flamethrower_data.json"
+hash = "714d320cc93227c341423705b9fae57a5ae3b27e69cacc4a54e53e09c3c54225"
+
+[[files]]
+file = "tacz/horror_guns/data/horror/data/guns/golden_minigun_data.json"
+hash = "9d54569d7836a8a375141653aaae4940e2cb9348c7b99ceaf48922bbc8fae74d"
+
+[[files]]
+file = "tacz/horror_guns/data/horror/data/guns/mining_laser_data.json"
+hash = "c09522d2631599bcf7ba4d64b540844076e4690e0c0f7e5761f4b02317863851"
+
+[[files]]
+file = "tacz/horror_guns/data/horror/data/guns/ray_gun_data.json"
+hash = "07cdf7954a4b176dd576b191c094f1b7f6a8126210226d1e97a7160f633df17f"
+
+[[files]]
+file = "tacz/horror_guns/data/horror/data/guns/space_pistol_data.json"
+hash = "2f0791b45c74c3b1920f888fc32deb1bc2e7c1e008522367f32adaf63888da72"
+
+[[files]]
+file = "tacz/horror_guns/data/horror/index/ammo/energy_cell.json"
+hash = "537a3d252f4a30362e837c087236af46ec3c3a30be7adcda05fb53ba211b2e0c"
+
+[[files]]
+file = "tacz/horror_guns/data/horror/index/guns/antimatter_rifle.json"
+hash = "6f7ccff102134293f52321e9edb1ecfea297eb427d0a898b7f2a9b8561f4c25a"
+
+[[files]]
+file = "tacz/horror_guns/data/horror/index/guns/flamethrower.json"
+hash = "0c9433f54da5d81b5975c6386a9bab4264063382d0814329fae36bf410dddff6"
+
+[[files]]
+file = "tacz/horror_guns/data/horror/index/guns/golden_minigun.json"
+hash = "e8a1043f5fb5be3f3a1f97b33e919bd5b55d55bb11ae5976d4b3b5c070617bd8"
+
+[[files]]
+file = "tacz/horror_guns/data/horror/index/guns/mining_laser.json"
+hash = "e72647666640a2bf46ade66a2bce21b4cb45798d249ccdd2683c2633ba5053be"
+
+[[files]]
+file = "tacz/horror_guns/data/horror/index/guns/ray_gun.json"
+hash = "bf64f29857780082a6fd3015ac46af45e6ba1da97eac60ec5a190513ab35cc75"
+
+[[files]]
+file = "tacz/horror_guns/data/horror/index/guns/space_pistol.json"
+hash = "c2c5716e8040fc1a64650ac5098f3b63de4a4e7cb836553a76b895efd6250136"
+
+[[files]]
+file = "tacz/horror_guns/gunpack.meta.json"
+hash = "730173895ef88b58000a18fcf6e03c1e6afe0ffe4ac561d0665af32cc15d49ca"

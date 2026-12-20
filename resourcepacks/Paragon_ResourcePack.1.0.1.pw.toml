@@ -1,0 +1,13 @@
+name = "Paragon RP 1.0.1 for 1.20"
+filename = "Paragon_ResourcePack.1.0.1.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Zq2HbKSa/versions/FhEST3nr/Paragon_ResourcePack.1.0.1.zip"
+hash-format = "sha1"
+hash = "12a68d40845a265571af336a8cf3aff1cd0851b3"
+
+[update]
+[update.modrinth]
+mod-id = "Zq2HbKSa"
+version = "FhEST3nr"

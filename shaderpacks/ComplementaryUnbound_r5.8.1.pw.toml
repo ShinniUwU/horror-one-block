@@ -1,0 +1,13 @@
+name = "r5.8.1"
+filename = "ComplementaryUnbound_r5.8.1.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/R6NEzAwj/versions/VMHXIk50/ComplementaryUnbound_r5.8.1.zip"
+hash-format = "sha1"
+hash = "af656a33be2cbd217ea08986ad2cdd76f6bbfe1c"
+
+[update]
+[update.modrinth]
+mod-id = "R6NEzAwj"
+version = "VMHXIk50"

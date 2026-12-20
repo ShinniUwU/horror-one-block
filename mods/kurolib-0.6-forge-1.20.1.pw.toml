@@ -1,0 +1,13 @@
+name = "KuroLIB 0.6"
+filename = "kurolib-0.6-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/aNPQU8kd/versions/xVFTln5i/kurolib-0.6-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "e4528aa13a2d0e975bf941795b0ba5fb9e207aea"
+
+[update]
+[update.modrinth]
+mod-id = "aNPQU8kd"
+version = "xVFTln5i"

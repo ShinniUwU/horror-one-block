@@ -1,0 +1,18 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:ender_eye"
+  },
+  "title": "HORROR: O",
+  "description": "Survive 5 nights",
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "x": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "horror:r2"
+}

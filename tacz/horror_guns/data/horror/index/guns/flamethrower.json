@@ -1,0 +1,8 @@
+{
+ "name": "horror.gun.flamethrower.name",
+ "display": "horror:flamethrower_display",
+ "data": "horror:flamethrower_data",
+ "tooltip": "horror.gun.flamethrower.desc",
+ "type": "mg",
+ "sort": 1
+}

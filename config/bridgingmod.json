@@ -1,0 +1,19 @@
+{
+ "version": 3,
+ "enableBridgingAssist": true,
+ "onlyBridgeWhenCrouched": false,
+ "supportedBridgeAxes": "BOTH",
+ "supportedBridgeAxesWhenCrouched": "FALLBACK",
+ "delayPostBridging": 3,
+ "showCrosshair": true,
+ "showOutline": true,
+ "showOutlineEvenWhenNotBridging": true,
+ "nonBridgeRespectsCrouchRules": true,
+ "outlineColour": -251669942,
+ "skipTorchBridging": true,
+ "enableSlabAssist": true,
+ "enableNonSolidReplace": true,
+ "showDebugHighlight": true,
+ "showNonBridgingDebugHighlight": false,
+ "showDebugTrace": false
+}

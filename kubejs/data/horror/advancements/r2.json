@@ -1,0 +1,18 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:iron_sword"
+  },
+  "title": "HORROR: R",
+  "description": "Kill 50 night monsters",
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "x": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "horror:r1"
+}

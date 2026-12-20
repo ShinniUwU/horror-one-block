@@ -1,0 +1,13 @@
+name = "Bridging Mod 2.5.1+1.20.1 (Forge)"
+filename = "BridgingMod-2.5.1+1.20.1.forge-release.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lO3s8hjs/versions/gzg9vbI3/BridgingMod-2.5.1%2B1.20.1.forge-release.jar"
+hash-format = "sha1"
+hash = "8336aa12271473fa9ef1850215d38627b789de77"
+
+[update]
+[update.modrinth]
+mod-id = "lO3s8hjs"
+version = "gzg9vbI3"

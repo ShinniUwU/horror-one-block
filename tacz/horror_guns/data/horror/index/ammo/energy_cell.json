@@ -1,0 +1,6 @@
+{
+ "name": "horror.ammo.energy_cell.name",
+ "display": "horror:energy_cell_display",
+ "stack_size": 60,
+ "sort": 1
+}

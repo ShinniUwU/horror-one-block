@@ -1,0 +1,17 @@
+{
+ "pack.horror.name": "Horror One Block Arsenal",
+ "pack.horror.desc": "Space Pistol, Ray Gun, Flamethrower, Mining Laser, Golden Minigun, Antimatter Rifle",
+ "horror.ammo.energy_cell.name": "Energy Cell",
+ "horror.gun.space_pistol.name": "Space Pistol",
+ "horror.gun.space_pistol.desc": "Standard issue on a station nobody answers from.",
+ "horror.gun.ray_gun.name": "Ray Gun",
+ "horror.gun.ray_gun.desc": "Goes pew. Things stop moving.",
+ "horror.gun.mining_laser.name": "Mining Laser",
+ "horror.gun.mining_laser.desc": "Not rated for use on faces. Works anyway.",
+ "horror.gun.flamethrower.name": "Flamethrower",
+ "horror.gun.flamethrower.desc": "Short range. Long consequences.",
+ "horror.gun.golden_minigun.name": "Golden Minigun",
+ "horror.gun.golden_minigun.desc": "Subtle.",
+ "horror.gun.antimatter_rifle.name": "Antimatter Rifle",
+ "horror.gun.antimatter_rifle.desc": "One shot. One less universe for it to hide in."
+}

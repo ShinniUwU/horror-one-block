@@ -1,0 +1,13 @@
+name = "Simple Voice Chat 1.20.1-2.6.22"
+filename = "voicechat-forge-1.20.1-2.6.22.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9eGKb6K1/versions/S11m0QIb/voicechat-forge-1.20.1-2.6.22.jar"
+hash-format = "sha1"
+hash = "ad9179e30cb7b3ffb42b3d9b8e2e9408b473d7fa"
+
+[update]
+[update.modrinth]
+mod-id = "9eGKb6K1"
+version = "S11m0QIb"

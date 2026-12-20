@@ -1,0 +1,8 @@
+{
+ "name": "horror.gun.mining_laser.name",
+ "display": "horror:mining_laser_display",
+ "data": "horror:mining_laser_data",
+ "tooltip": "horror.gun.mining_laser.desc",
+ "type": "smg",
+ "sort": 5
+}

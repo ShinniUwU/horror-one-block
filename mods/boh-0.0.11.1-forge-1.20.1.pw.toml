@@ -1,0 +1,13 @@
+name = "The Box Of Horrors [FORGE] 0.0.11"
+filename = "boh-0.0.11.1-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Nt0wLqt5/versions/Q8rtR86s/boh-0.0.11.1-forge-1.20.1.jar"
+hash-format = "sha1"
+hash = "c7e017780273e1ced5a029db66cc10abe82521f4"
+
+[update]
+[update.modrinth]
+mod-id = "Nt0wLqt5"
+version = "Q8rtR86s"

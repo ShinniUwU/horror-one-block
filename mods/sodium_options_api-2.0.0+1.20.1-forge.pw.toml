@@ -1,0 +1,13 @@
+name = "Sodium Options API 2.0.0 (Forge 1.20.1)"
+filename = "sodium_options_api-2.0.0+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Es5v4eyq/versions/mkvdFezG/sodium_options_api-2.0.0%2B1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "f445a901fa308582dc7d3b0ea0de90343add355d"
+
+[update]
+[update.modrinth]
+mod-id = "Es5v4eyq"
+version = "mkvdFezG"

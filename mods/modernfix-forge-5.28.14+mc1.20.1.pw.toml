@@ -1,0 +1,13 @@
+name = "modernfix-forge-5.28.14+mc1.20.1.jar"
+filename = "modernfix-forge-5.28.14+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/nmDcB62a/versions/LIS9Aj7N/modernfix-forge-5.28.14%2Bmc1.20.1.jar"
+hash-format = "sha1"
+hash = "569a4145486bb76048b1035cafadda3ef13a05a6"
+
+[update]
+[update.modrinth]
+mod-id = "nmDcB62a"
+version = "LIS9Aj7N"

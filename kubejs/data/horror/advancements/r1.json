@@ -1,0 +1,18 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:gunpowder"
+  },
+  "title": "HORROR: R",
+  "description": "Find your first gun",
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "x": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "horror:o1"
+}

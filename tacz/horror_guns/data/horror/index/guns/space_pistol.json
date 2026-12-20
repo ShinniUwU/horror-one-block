@@ -1,0 +1,8 @@
+{
+ "name": "horror.gun.space_pistol.name",
+ "display": "horror:space_pistol_display",
+ "data": "horror:space_pistol_data",
+ "tooltip": "horror.gun.space_pistol.desc",
+ "type": "pistol",
+ "sort": 8
+}

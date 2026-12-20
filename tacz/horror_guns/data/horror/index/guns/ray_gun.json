@@ -1,0 +1,8 @@
+{
+ "name": "horror.gun.ray_gun.name",
+ "display": "horror:ray_gun_display",
+ "data": "horror:ray_gun_data",
+ "tooltip": "horror.gun.ray_gun.desc",
+ "type": "pistol",
+ "sort": 10
+}

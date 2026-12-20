@@ -1,0 +1,18 @@
+{
+ "display": {
+  "icon": {
+   "item": "minecraft:grass_block"
+  },
+  "title": "HORROR: H",
+  "description": "Break the one block 50 times",
+  "frame": "goal",
+  "show_toast": true,
+  "announce_to_chat": true
+ },
+ "criteria": {
+  "x": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "horror:root"
+}
