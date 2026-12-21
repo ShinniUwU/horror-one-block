@@ -314,6 +314,8 @@ BlockEvents.broken(event => {
   let b = event.block, pl = event.player, server = event.server, d = server.persistentData
   if (!pl) return
   if (hNotYours(event.level, pl, b)) { event.cancel(); return }
+  // the altar belongs to everyone
+  if (b.id == 'horror:blood_altar' && !pl.isCreative()) { hBar(pl, 'The altar cannot be broken', 'red'); event.cancel(); return }
   if (b.id == 'horror:lucky_block') hLucky(server, pl, b.x + 0.5, b.y + 1, b.z + 0.5)
   if (String(event.level.dimension) != 'minecraft:overworld') return
   let own = hOwnerAt(server, b.x, b.y, b.z)
@@ -417,8 +419,10 @@ function hEnchantMenu(pl, slot) {
     return
   }
   let st = inv.getItem(slot), pool = hAltarPool(st), cur = hLevels(st), total = 0, was = String(st.id); Object.keys(cur).forEach(k => { total += cur[k] })
-  let cost = 2 + Math.floor(total * 0.6 + total * total * 0.06), keys = Object.keys(pool), rows = 2 + Math.ceil(keys.length / 5), table = hTable(pl.server), stones = hLapis(pl)
-  hMenu(pl, '§f' + hItemName(st) + '   ' + have + ' emeralds', gui => {
+  let cost = 2 + Math.floor(total * 0.6 + total * total * 0.06), keys = Object.keys(pool), rows = 2 + Math.ceil(keys.length / 5), table = hTable(pl.server), stones = hLapis(pl), parts = hNum(pl, 'parts')
+  // gun parts pay up to half
+  let half = p => Math.min(hNum(pl, 'parts'), Math.floor(p / 2))
+  hMenu(pl, '§f' + hItemName(st) + '   ' + have + ' emeralds' + (parts ? '   ' + parts + ' parts' : ''), gui => {
     gui.slot(4, 0, s => { s.item = st.copy() })
     gui.slot(0, rows - 1, s => { s.item = hIcon(Item.of('minecraft:paper'), 'Other item', 'gray', []); s.leftClicked = e => hEnchantMenu(pl, -1) })
     hTableSlot(pl, gui, rows - 1, () => hEnchantMenu(pl, slot))
@@ -427,11 +431,12 @@ function hEnchantMenu(pl, slot) {
       if (lv) lines.push(['Now: ' + w[2](lv), 'gray'])
       if (!full) lines.push([(lv ? 'Next: ' : '') + w[2](lv + 1), 'aqua'])
       lines.push(['Level ' + lv + ' of ' + pool[k], 'dark_gray']); if (full) lines.push(['Maxed out', 'gold']); else if (low) lines.push(['Needs enchanting table level ' + Math.min(4, lv + 1), 'red'])
-      else { lines.push([price + ' emeralds', have >= price ? 'green' : 'red']); if (lapis) lines.push([lapis + ' lapis', stones >= lapis ? 'green' : 'red']) }
+      else { let use = half(price); lines.push([(price - use) + ' emeralds', have >= price - use ? 'green' : 'red']); if (use) lines.push([use + ' gun parts', 'aqua']); if (lapis) lines.push([lapis + ' lapis', stones >= lapis ? 'green' : 'red']) }
       s.item = hIcon(Item.of(w[1], Math.max(1, lv)), w[0] + (full ? '' : ' ' + (lv + 1)), full ? 'gold' : low ? 'gray' : 'light_purple', lines)
       s.leftClicked = e => {
         let now = inv.getItem(slot); if (full || low || String(now.id) != was) { if (low) hSoundTo(pl, 'minecraft:entity.villager.no'); return }
-        if (!hSpendTwo(pl, price, lapis)) return
+        let use = half(price); if (!hSpendTwo(pl, price - use, lapis)) return
+        if (use) hSetNum(pl, 'parts', hNum(pl, 'parts') - use)
         cur[k] = lv + 1
         now.getOrCreateTag().put('Enchantments', NBT.toTag(Object.keys(cur).map(q => ({ id: q, lvl: NBT.s(cur[q]) }))))
         hSoundTo(pl, 'minecraft:block.enchantment_table.use', 0.8); hEnchantMenu(pl, slot)
@@ -472,6 +477,7 @@ function hStation(pl, b) {
   if (id == 'horror:ammo_crate') { if (pl.isCrouching()) return false; hCrateUse(pl, b); return true }
   if (id == 'horror:cage_lock') { hCageOpen(pl); return true }
   if (id == 'minecraft:anvil' && b.x == H_ANVIL[0] && b.y == H_ANVIL[1] + 1 && b.z == H_ANVIL[2]) { hRepairMenu(pl); return true }
+  if (hSellBin(b)) { hSellMenu(pl); return true }
   return false
 }
 BlockEvents.rightClicked(event => { if (String(event.hand) == 'MAIN_HAND' && hStation(event.player, event.block)) event.cancel() })
@@ -865,7 +871,7 @@ function hMawTick(server) {
 // ---------- arms dealer
 function hDealerNear(server, a) { let hit = false; server.overworld().getEntities().forEach(e => { if (e.getTags().contains('hob_dealer') && Math.abs(e.x - a[0]) < 12 && Math.abs(e.z - a[2]) < 12) hit = true }); return hit }
 function hDealer(server, n, a, who) {
-  hStall(server)
+  hStall(server); hSellSign(server)
   let spot = [H_STALL[0], H_STALL[1] + 1, H_STALL[2] + 1]
   hCmd(server, 'execute in minecraft:overworld run summon minecraft:wandering_trader ' + (spot[0] + 0.5) + ' ' + spot[1] + ' ' + (spot[2] + 0.5) + ' {Tags:["hob_dealer"],NoAI:1b,Invulnerable:1b,PersistenceRequired:1b,DespawnDelay:0,Rotation:[180f,0f],CustomName:\'{"text":"The Trader","color":"gold"}\',CustomNameVisible:1b}')
 }
@@ -994,16 +1000,27 @@ EntityEvents.spawned(event => {
 
 // whoever hit it last in the past five seconds, so knocking one into the void counts too
 function hCredit(e) { let c = e.getKillCredit(); return c && c.isPlayer() ? c : null }
+// emeralds burst out where it died. Over the void they would be lost, so they go straight to the killer
+function hDropEm(e, k, n) {
+  let l = e.level, x = Math.floor(e.x), z = Math.floor(e.z), ground = false
+  for (let y = Math.floor(e.y); y > e.y - 40 && !ground; y--) if (hSolid(l, x, y, z)) ground = true
+  if (!ground || String(l.dimension) != 'minecraft:overworld') { k.give(Item.of('minecraft:emerald', n)); return }
+  let piles = Math.min(n, 5)
+  for (let i = 0; i < piles; i++) {
+    let c = Math.floor(n / piles) + (i < n % piles ? 1 : 0), it = l.createEntity('minecraft:item'), a = Math.random() * Math.PI * 2
+    it.setItem(Item.of('minecraft:emerald', c)); it.setPosition(e.x, e.y + 0.6, e.z); it.setMotion(Math.cos(a) * 0.12, 0.28, Math.sin(a) * 0.12); it.setPickUpDelay(8); it.spawn()
+  }
+}
 function hReward(server, e, k) {
   if (!k || e.getTags().contains('hob_paid')) return
   e.addTag('hob_paid')
   let n = server.persistentData.getInt('hob_night'), kills = hNum(k, 'kills') + 1, got = []
   hSetNum(k, 'kills', kills)
   if (kills == 50) hBadge(k, 'r2')
-  if (e.getTags().contains('hob_giant')) { k.give(Item.of('minecraft:emerald', 15)); hGiveGun(k, hPickGun(Math.min(4, hTierOf(k) + 1), k)); if (Math.random() < 0.5) k.give('horror:cage_key'); return }
+  if (e.getTags().contains('hob_giant')) { hDropEm(e, k, 15); hGiveGun(k, hPickGun(Math.min(4, hTierOf(k) + 1), k)); if (Math.random() < 0.5) k.give('horror:cage_key'); return }
   let em = (2 + Math.floor(Math.random() * 3) + Math.min(4, Math.floor(n / 3))) * (hBlood(n) ? 2 : 1), held = k.mainHandItem, luck = Math.max(held.getEnchantmentLevel('horror:bounty'), held.getEnchantmentLevel('minecraft:looting'))
   if (luck > 0) { let x = em * (1 + 0.35 * luck); em = Math.floor(x) + (Math.random() < x % 1 ? 1 : 0) }
-  k.give(Item.of('minecraft:emerald', em)); got.push('+' + em + (em == 1 ? ' emerald' : ' emeralds'))
+  hDropEm(e, k, em); got.push('+' + em + (em == 1 ? ' emerald' : ' emeralds'))
   hBar(k, got.join('  +'), 'green')
 }
 // some horror mobs throw their knife or mask on the ground by script when they die, and the mutants fall apart into items
@@ -1036,7 +1053,7 @@ function hStall(server) {
   set(-3, 1, -1, 'lantern'); set(3, 1, -1, 'lantern'); set(0, 5, 1, 'lantern')
 }
 // islands are earned: each one rises when the first player reaches its zone
-function hShrines(server) { hShrinesUp(server); server.scheduleInTicks(20, () => hScenery(server)) }
+function hShrines(server) { hShrinesUp(server); hSellSign(server); server.scheduleInTicks(20, () => hScenery(server)) }
 function hShrinesUp(server) {
   let d = server.persistentData, l = server.overworld(), top = d.getInt('hob_top'), fresh = []
   server.players.forEach(p => { top = Math.max(top, hZoneOf(server, p.uuid)) }); d.putInt('hob_top', top)

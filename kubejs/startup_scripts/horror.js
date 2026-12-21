@@ -30,7 +30,7 @@ StartupEvents.registry('block', event => {
   event.create('horror:cage_wall').displayName('Cage Wall').unbreakable().resistance(1200000).soundType('deepslate')
   event.create('horror:cage_bars').displayName('Cage Bars').unbreakable().resistance(1200000).notSolid().renderType('cutout').soundType('metal')
   event.create('horror:cage_lock').displayName('Cage Lock').unbreakable().resistance(1200000).notSolid().renderType('cutout').soundType('metal')
-  event.create('horror:blood_altar').displayName('Blood Altar').hardness(2).resistance(1200).soundType('deepslate')
+  event.create('horror:blood_altar').displayName('Blood Altar').hardness(-1).resistance(3600000).soundType('deepslate')
     .textureSide('up', 'horror:block/blood_altar_top').textureSide('down', 'minecraft:block/polished_blackstone')
     .textureSide('north', 'horror:block/blood_altar').textureSide('south', 'horror:block/blood_altar').textureSide('east', 'horror:block/blood_altar').textureSide('west', 'horror:block/blood_altar')
 })
@@ -249,9 +249,12 @@ if (Platform.isClientEnvironment()) ForgeEvents.onEvent('net.minecraftforge.clie
 // client only: a Sort button on chest screens. Shop and enchant menus use the same screen, they have emeralds in the title
 global.hSortButton = event => {
   try {
-    let sc = event.getScreen(), CS = Java.loadClass('net.minecraft.client.gui.screens.inventory.ContainerScreen')
+    let sc = event.getScreen(), CS = Java.loadClass('net.minecraft.client.gui.screens.inventory.ContainerScreen'), IS = Java.loadClass('net.minecraft.client.gui.screens.inventory.InventoryScreen')
+    let B = Java.loadClass('net.minecraft.client.gui.components.Button'), own = () => Client.player.sendData('hob_sort', { own: true })
+    // your own inventory, from E or under a chest. The hotbar stays as it is
+    if (sc instanceof IS) { event.addListener(B.builder(Text.of('Sort'), b => own()).bounds(sc.getGuiLeft() + sc.getXSize() - 38, sc.getGuiTop() - 15, 36, 14).build()); return }
     if (!(sc instanceof CS) || String(sc.getTitle().getString()).indexOf('emeralds') >= 0) return
-    let B = Java.loadClass('net.minecraft.client.gui.components.Button')
+    event.addListener(B.builder(Text.of('Sort'), b => own()).bounds(sc.getGuiLeft() + sc.getXSize() - 38, sc.getGuiTop() + sc.getYSize() - 95, 36, 12).build())
     event.addListener(B.builder(Text.of('Sort'), b => Client.player.sendData('hob_sort', {})).bounds(sc.getGuiLeft() + sc.getXSize() - 38, sc.getGuiTop() - 15, 36, 14).build())
     let SC = Java.loadClass('net.minecraft.client.gui.screens.Screen'), TT = Java.loadClass('net.minecraft.client.gui.components.Tooltip')
     event.addListener(B.builder(Text.of('Fill'), b => Client.player.sendData('hob_fill', { all: SC.hasShiftDown() })).bounds(sc.getGuiLeft() + sc.getXSize() - 76, sc.getGuiTop() - 15, 36, 14).tooltip(TT.create(Text.of('Moves everything this chest already has some of. Hold Shift to move your whole inventory except the hotbar'))).build())

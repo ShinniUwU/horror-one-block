@@ -1,12 +1,12 @@
 name = "Horror One Block"
 author = "Shinni"
-version = "1"
+version = "3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "12ccde4e3b4d040d3276dee6196f8c14dc3ec87761805a5df129effd9514b6be"
+hash = "776e0c5052a5b1b77455788d7d95eb4a804659242ebde95f92253764bb8266f0"
 
 [versions]
 minecraft = "1.20.1"

@@ -147,7 +147,7 @@ hash = "64e2393805ee3a8c893cbf24cdab23f9c2151de0f55fc8bceb28e42170cbccc4"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "c02a2882120dd39529076142ab3549c497070d504a31c6858f3c93b88a545f35"
+hash = "328de3326173d1d250392aaff3f597bd5c696239265e306dd57d3404c97becd0"
 preserve = true
 
 [[files]]
@@ -517,15 +517,19 @@ hash = "a55cfdec83090b2cefef23a0fdbb15c4daf67998165ae4e11c387616fa349226"
 
 [[files]]
 file = "kubejs/server_scripts/10_horror.js"
-hash = "838ad2e256f4ba419d3f2fd2955e1b7daa68df65cfe443c526783b295409d02a"
+hash = "627ff40af383be0df9a45534dfd2c742584d0a21cf17f530ae7613c9cfe84d90"
 
 [[files]]
 file = "kubejs/server_scripts/20_extras.js"
-hash = "d4f2241659a0a9fa81cdf5138496a7363adcf14bb96ed9f8b5f8c1a5e236b852"
+hash = "9967a2f0f37af43d4ea73edbe2a508b48012e09ecc5de69264303d0dd2d14c33"
 
 [[files]]
 file = "kubejs/server_scripts/30_islands.js"
 hash = "d03ce73a560764dfa5799dff983d7e92ecfc482c1b35516c08cd9b6e922a86bf"
+
+[[files]]
+file = "kubejs/server_scripts/40_sell.js"
+hash = "9207a8f03cb9f2e80364d567cbc74d67621b60dc4d2af005f7ba386b0c4c36e9"
 
 [[files]]
 file = "kubejs/startup_scripts/00_guns.js"
@@ -533,7 +537,7 @@ hash = "3110db96b78924e5d06fae081b01cef4118bc260e901d1b45f367c059964348a"
 
 [[files]]
 file = "kubejs/startup_scripts/horror.js"
-hash = "d4d9d00eaa8af8f498f0765a979e8561dc686473741fe1f166dadb981c10e9c6"
+hash = "94cbe9fa52156b39aa2ef3353d6f25cc0b53bc12ab626cc6b476b50898940c80"
 
 [[files]]
 file = "mods/BridgingMod-2.5.1+1.20.1.forge-release.pw.toml"
@@ -731,7 +735,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "55d49e1fb6379f39303466812befae37baac69d08e7793ddffb0238f307749ad"
+hash = "c4f8006d5ae8a8f1b93a581a1c744b2470d8d6c7e5258b9acb49159ece5b75e8"
 preserve = true
 
 [[files]]

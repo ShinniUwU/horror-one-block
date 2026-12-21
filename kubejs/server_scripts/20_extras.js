@@ -292,10 +292,10 @@ function hSortKey(st) {
   return group + ' ' + id.split(':')[1] + (g ? g.name : '')
 }
 NetworkEvents.dataReceived('hob_sort', event => {
-  let p = event.player, m = p.containerMenu, kind = String(m.getClass().getName())
-  if (kind.indexOf('ChestMenu') < 0 || kind.indexOf('kubejs') >= 0) return
-  let box = [], items = []
-  m.slots.forEach(q => { if (q.container != p.inventory) box.push(q) })
+  let p = event.player, m = p.containerMenu, kind = String(m.getClass().getName()), box = [], items = []
+  // own: your inventory without the hotbar, from any screen
+  if (event.data.getBoolean('own')) { m.slots.forEach(q => { if (q.container == p.inventory && q.getContainerSlot() >= 9 && q.getContainerSlot() < 36) box.push(q) }) }
+  else { if (kind.indexOf('ChestMenu') < 0 || kind.indexOf('kubejs') >= 0) return; m.slots.forEach(q => { if (q.container != p.inventory) box.push(q) }) }
   box.forEach(q => { let st = q.getItem(); if (st.isEmpty()) return
     items.forEach(o => { if (!st.isEmpty() && o.count < o.getMaxStackSize() && $IS.isSameItemSameTags(o, st)) { let n = Math.min(st.count, o.getMaxStackSize() - o.count); o.grow(n); st.shrink(n) } })
     if (!st.isEmpty()) items.push(st.copy())
