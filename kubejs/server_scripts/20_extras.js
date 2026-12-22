@@ -27,6 +27,7 @@ function hShelves(pl) {
     [[Item.of('minecraft:totem_of_undying'), 32, 2], [Item.of('minecraft:netherite_ingot'), 40, 2], [Item.of('minecraft:enchanted_golden_apple'), 45, 1], [Item.of('minecraft:ender_pearl', 4), 6, 4], [Item.of('minecraft:diamond_leggings'), 22, 1], gun(4, 5), [best, 90, 1]]
   ]
   if (part) out[2].push([part, 14, 1])
+  out.forEach(shelf => shelf.forEach(q => { q[1] = hCheaper(pl, q[1]) }))
   return out
 }
 function hPane(color, name, c, lines) { return hIcon(Item.of('minecraft:' + color + '_stained_glass_pane'), name, c, lines || []) }

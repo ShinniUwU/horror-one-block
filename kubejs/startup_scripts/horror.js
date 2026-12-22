@@ -120,6 +120,7 @@ StartupEvents.registry('entity_type', event => {
 // altar enchants on guns: vanilla enchants do nothing to bullets, so apply them here
 ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingHurtEvent', event => { global.hGunHurt(event) })
 global.hGunHurt = event => {
+  if (global.hRebHurt) global.hRebHurt(event)   // rebirth perks, 50_rebirth.js
   let tank = event.entity.persistentData.getFloat('hob_tank'); if (tank > 1) event.setAmount(event.amount / tank)
   let src = event.source.player
   if (!src) return

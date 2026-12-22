@@ -517,11 +517,11 @@ hash = "a55cfdec83090b2cefef23a0fdbb15c4daf67998165ae4e11c387616fa349226"
 
 [[files]]
 file = "kubejs/server_scripts/10_horror.js"
-hash = "627ff40af383be0df9a45534dfd2c742584d0a21cf17f530ae7613c9cfe84d90"
+hash = "8ba1d72fc0fccf904797373d96cd63136851658e505c76c7ca7515f92674a1b5"
 
 [[files]]
 file = "kubejs/server_scripts/20_extras.js"
-hash = "9967a2f0f37af43d4ea73edbe2a508b48012e09ecc5de69264303d0dd2d14c33"
+hash = "691d33d3c7ac6a9ab8ef846dd11173777f57da31f416f98518526038e49136d6"
 
 [[files]]
 file = "kubejs/server_scripts/30_islands.js"
@@ -532,12 +532,16 @@ file = "kubejs/server_scripts/40_sell.js"
 hash = "9207a8f03cb9f2e80364d567cbc74d67621b60dc4d2af005f7ba386b0c4c36e9"
 
 [[files]]
+file = "kubejs/server_scripts/50_rebirth.js"
+hash = "ab1d131a8e1d08d04441b82d66f0c1f170fe69cb290fd256a1c4aab4626ac718"
+
+[[files]]
 file = "kubejs/startup_scripts/00_guns.js"
 hash = "3110db96b78924e5d06fae081b01cef4118bc260e901d1b45f367c059964348a"
 
 [[files]]
 file = "kubejs/startup_scripts/horror.js"
-hash = "94cbe9fa52156b39aa2ef3353d6f25cc0b53bc12ab626cc6b476b50898940c80"
+hash = "3ff8bb61f18472ae29c82c15286e464477529dbd92b391f9c591fa718d186279"
 
 [[files]]
 file = "mods/BridgingMod-2.5.1+1.20.1.forge-release.pw.toml"

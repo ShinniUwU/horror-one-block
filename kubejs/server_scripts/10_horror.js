@@ -131,7 +131,8 @@ function hSetNum(pl, k, v) { pl.server.persistentData.putInt(k + '_' + pl.uuid, 
 // everyone shares one island around the first block: [centre, players]
 function hIslands(server) { let who = hPlayers(server); return who.length ? [[[20, global.HCFG.anchor[1], 0], who]] : [] }
 function hZoneOf(server, uuid) { return Math.min(global.HZONES.length - 1, server.persistentData.getInt('zone_' + uuid)) }
-function hTierOf(pl) { return Math.min(4, Math.max(global.HZONES[hZoneOf(pl.server, pl.uuid)][2], Math.floor(pl.server.persistentData.getInt('hob_night') / 3))) }
+// after a rebirth loot goes by the zone alone, or a late night would hand out top guns in the first one
+function hTierOf(pl) { if (hReb(pl)) return Math.min(4, global.HZONES[hZoneOf(pl.server, pl.uuid)][2]); return Math.min(4, Math.max(global.HZONES[hZoneOf(pl.server, pl.uuid)][2], Math.floor(pl.server.persistentData.getInt('hob_night') / 3))) }
 // a won gun is never one you carry or got lately, as long as there is another choice. Two players can still get the same one
 function hFreshGuns(ids, pl) {
   if (!pl) return ids
@@ -334,7 +335,7 @@ BlockEvents.broken(event => {
   if (mine == 50) hBadge(pl, 'h')
   if (!hNum(pl, 'gun') && mine >= global.HCFG.firstGunAt) { hSetNum(pl, 'gun', 1); hGiveGun(pl, 'tacz:glock_17') }
   // the next block
-  let since = d.getInt('since_' + own) + 1, lucky = up || since >= global.HCFG.luckyPity * (zi < 3 ? 1 : 1.6) || Math.random() < (zi < 3 ? global.HCFG.luckyChance : global.HCFG.luckyLate)
+  let since = d.getInt('since_' + own) + 1, luck = hLuckOf(server, own), lucky = up || since >= global.HCFG.luckyPity * (zi < 3 ? 1 : 1.6) / luck || Math.random() < (zi < 3 ? global.HCFG.luckyChance : global.HCFG.luckyLate) * luck
   d.putInt('since_' + own, lucky ? 0 : since)
   let chest = !lucky && mine > 4 && (mine == 7 || Math.random() < (zi < 3 ? 0.05 : 0.018))
   let id = lucky ? 'horror:lucky_block' : chest ? 'minecraft:chest' : mine == 1 ? 'minecraft:dirt' : mine < 5 ? 'minecraft:oak_log' : hWeighted(hMinable(pl, global.HZONES[hZoneOf(server, own)][3]))
@@ -411,10 +412,10 @@ function hEnchantMenu(pl, slot) {
   let have = hGold(pl)
   if (slot < 0) {
     let found = []; for (let i = 0; i < 41 && found.length < 27; i++) if (hAltarPool(inv.getItem(i))) found.push(i)
-    if (!found.length) { hBar(pl, 'Bring a gun, weapon, tool or armor', 'gray'); return }
+    if (!found.length && !hRebReady(pl)) { hBar(pl, 'Bring a gun, weapon, tool or armor', 'gray'); return }
     hMenu(pl, '§fEnchant what?   ' + have + ' emeralds', gui => {
       found.forEach((i, k) => gui.slot(k % 9, Math.floor(k / 9), s => { s.item = inv.getItem(i).copy(); s.leftClicked = e => hEnchantMenu(pl, i) }))
-      hTableSlot(pl, gui, 3, () => hEnchantMenu(pl, -1))
+      hTableSlot(pl, gui, 3, () => hEnchantMenu(pl, -1)); hRebSlot(pl, gui, 4, 3)
     }, 4)
     return
   }
@@ -425,7 +426,7 @@ function hEnchantMenu(pl, slot) {
   hMenu(pl, '§f' + hItemName(st) + '   ' + have + ' emeralds' + (parts ? '   ' + parts + ' parts' : ''), gui => {
     gui.slot(4, 0, s => { s.item = st.copy() })
     gui.slot(0, rows - 1, s => { s.item = hIcon(Item.of('minecraft:paper'), 'Other item', 'gray', []); s.leftClicked = e => hEnchantMenu(pl, -1) })
-    hTableSlot(pl, gui, rows - 1, () => hEnchantMenu(pl, slot))
+    hTableSlot(pl, gui, rows - 1, () => hEnchantMenu(pl, slot)); hRebSlot(pl, gui, 4, rows - 1)
     keys.forEach((k, i) => gui.slot(2 + i % 5, 1 + Math.floor(i / 5), s => {
       let lv = cur[k] || 0, full = lv >= pool[k], low = !full && table < 4 && lv + 1 > table, lapis = lv ? lv + 1 : 0, price = cost + (H_DEAR[k] && !full ? H_DEAR[k][lv] : 0), w = H_WHAT[k] || global.HUPS[k.split(':')[1]].slice(1), lines = []
       if (lv) lines.push(['Now: ' + w[2](lv), 'gray'])
@@ -802,7 +803,7 @@ function hSkinwalker(server, n, at) {
   let who = all[Math.floor(Math.random() * all.length)], e = hSpawn(server, ['horror:skinwalker', 45, 6], n, false, at)
   if (!e) return null
   e.setCustomName(Text.of(who.username)); e.setCustomNameVisible(true); e.addTag('hob_hiding'); e.addTag('hob_skin')
-  HR.skin = e; HR.skinT = 0
+  HR.skin = e; HR.skinT = 0; hRebSkin(server, who, e)
   return e
 }
 function hReveal(server, e) {
@@ -1020,6 +1021,7 @@ function hReward(server, e, k) {
   if (e.getTags().contains('hob_giant')) { hDropEm(e, k, 15); hGiveGun(k, hPickGun(Math.min(4, hTierOf(k) + 1), k)); if (Math.random() < 0.5) k.give('horror:cage_key'); return }
   let em = (2 + Math.floor(Math.random() * 3) + Math.min(4, Math.floor(n / 3))) * (hBlood(n) ? 2 : 1), held = k.mainHandItem, luck = Math.max(held.getEnchantmentLevel('horror:bounty'), held.getEnchantmentLevel('minecraft:looting'))
   if (luck > 0) { let x = em * (1 + 0.35 * luck); em = Math.floor(x) + (Math.random() < x % 1 ? 1 : 0) }
+  if (hReb(k)) { let x = em * (1 + H_REB.em * hReb(k)); em = Math.floor(x) + (Math.random() < x % 1 ? 1 : 0) }
   hDropEm(e, k, em); got.push('+' + em + (em == 1 ? ' emerald' : ' emeralds'))
   hBar(k, got.join('  +'), 'green')
 }
@@ -1036,6 +1038,7 @@ EntityEvents.death(event => {
   let server = event.server, k = event.source.player, maw = e.getTags().contains('hob_maw')
   if (maw) {
     HR.maw = null; hCmd(server, 'bossbar remove horror:maw'); hTitle(server, 'THE MAW IS DEAD', 'gold', 'For now.')
+    server.players.forEach(p => hSetNum(p, 'mawok', 1))
     hPlayers(server).forEach(p => { hBadge(p, 'r3'); p.give(Item.of('minecraft:emerald', 20)); p.give('horror:cage_key'); hGiveGun(p, hPickGun(Math.min(4, hTierOf(p) + 1), p)) })
     return
   }
